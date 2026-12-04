@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.windy/
+.tools/
+.venv-302ai/
+.agents/skills/302ai-cli/
+.env
+.env.*
+!.env.example
